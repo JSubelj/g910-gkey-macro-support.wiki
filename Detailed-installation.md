@@ -3,7 +3,7 @@ So, the most basic install isn't for you! Here you go:
    - Python 3.7
    - git
    - [g810-led controller](https://github.com/MatMoul/g810-led) (we've got a package for Arch based distros: [aur](https://aur.archlinux.org/packages/g810-led-git/))
-   - uinput kernel module (more on this [here](tjjr.fi/sw/python-uinput/#Usage))
+   - uinput kernel module (more on this [here](https://tjjr.fi/sw/python-uinput/#Usage))
  - If that's checked then onto the installation:
    - disable Gkeys to Fkeys mapping: `g910-led -gkm 1` (probably will include that on program start)
    - load uinput kernel module: `modprobe uinput` (on Manjaro should be loaded by default afaik) 
