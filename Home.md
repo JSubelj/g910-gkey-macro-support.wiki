@@ -17,5 +17,5 @@ The most basic installation (assuming you already have [g810-led controller](htt
 - disable Gkeys to Fkeys mapping: `g910-led -gkm 1`
 - start the daemon: `systemctl start g910-gkeys`
 - and you are good to go! Press G1 button (with cursor on a writable area) and it should write out `Its WORKING!!!%%`
-- if it doesn't, don't despair and look into more detailed instructions [here]()
+- if it doesn't, don't despair and look into more detailed instructions [here](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Detailed-installation)
 
