@@ -1,4 +1,3 @@
-# Detailed installation
 So, the most basic install isn't for you! Here you go:
  - First check that you have the needed requirements:
    - Python 3.7
