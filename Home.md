@@ -1,4 +1,4 @@
-# Logitech G910 keyboard gkey support for Linux
+# Logitech G910 keyboard gkey support for Linux v0.1.0
 
 Because I didn't find any GKey support for Logitech G910 keyboard I decided to create this GKey mapper.
 Code is based on an [issue](https://github.com/CReimer/g910-gkey-uinput/issues/3)
