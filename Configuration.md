@@ -47,7 +47,6 @@ The driver is set up so that it will work without any data in config (using the 
     }
 }      
 ```
-With `keyboard_mapping` key you can set your keyboard layout.  Also not all possible characters are supported (yeah no emojis!). Supported characters and control keys can be viewed in [supported_keys.txt](https://github.com/JSubelj/g910-gkey-macro-support/blob/master/docs/supported_keys.txt) (or if you like to dwell in python dicts: [char_uinput_mapper.py](https://github.com/JSubelj/g910-gkey-macro-support/blob/master/lib/data_mappers/char_uinput_mapper.py))
 
 ## Config keys
 There are two main types of config keys. One is `keyboard_mapping` with which you can set your keyboard layout. Currently only `si` and `en` layouts are supported, that can be also viewed in [supported_configs.py](https://github.com/JSubelj/g910-gkey-macro-support/blob/master/lib/data_mappers/supported_configs.py). The second ones are the `g*` keys. They add functionality to gkeys.
