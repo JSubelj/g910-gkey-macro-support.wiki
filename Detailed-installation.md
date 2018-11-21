@@ -19,8 +19,8 @@ So, the most basic install isn't for you! Here you go:
    - you can also enable it (so that it will run on startup) with: `systemctl enable g910-gkeys`
    - and that't it. The driver should work and pressing the G1 key should typeout `Its WORKING!!!%%`
 
-Now that you installed it you can configure your Gkeys mapping as described here: [Configuration]()
+Now that you installed it you can configure your Gkeys mapping as described here: [Configuration](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Configuration)
 
-If the driver still dosen't work correctly troubleshoot it as described here: [Troubleshooting]()
+If the driver still dosen't work correctly troubleshoot it as described here: [Troubleshooting](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Troubleshooting)
 
 
