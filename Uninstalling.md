@@ -1,0 +1,6 @@
+So to uninstall this driver you need files.txt created on installation or [install](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Detailed-installation) the program again so that the files.txt is created.
+
+ - Now you can run: `cat files.txt | sudo xargs rm -rf`
+ - This will delete all installed files from your system. Now I also recommend disabling the service (if you enabled it) so that you don't have any unneeded errors in you journal: `systemctl disable g910-gkeys`
+ - You can also remove the service file with: `rm /etc/systemd/system/g910-gkeys.service`
+ - If you won't be reinstalling the program (sad to see you go), you should also remove the configuration, so it doesnt bloat your `/etc/` folder: `rm /etc/g910-gkeys -rf`
