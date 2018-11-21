@@ -57,7 +57,7 @@ In each `g*` object you have two entities `hotkey_type` and `do` which set what 
 There are currently 4 hotkey types: `nothing`, `shortcut`, `typeout` and `run`, their functionality is as follows:
 - `nothing`:  Do nothing
 - `typeout`: Types out what is written in "do" key, as you would on a keyboard (note: new line is `\n` and tab is `\t`)
-- `shortcut`: Clicks keys that are separated by a comma at the same time (ex. for copying "ctrl+c", or pasting and writing out: "ctrl+v,i, ,d,i,d, ,i,t"). For characters only simple ones (without altgr or shift pressing) are supported so characters like @ can't be typed in shortcut, you'll have to use typeout for that.
+- `shortcut`: Clicks keys that are separated by a comma at the same time (ex. for copying "ctrl+c", or pasting and writing out: "ctrl+v,i, ,d,i,d, ,i,t"). For characters, only simple ones (without altgr or shift pressing) are supported, so characters like @ can't be typed in shortcut, you'll have to use typeout for that.
 - `run`: Runs a command from command line (in daemon mode only CLI programs more about this here: [Why can't I run graphic programs by default]())
 
 Also not all possible characters and control keys are supported (yeah no emojis!). Supported characters and control keys can be viewed in [supported_keys.txt](https://github.com/JSubelj/g910-gkey-macro-support/blob/master/docs/supported_keys.txt) (or if you like to dwell in python dicts: [char_uinput_mapper.py](https://github.com/JSubelj/g910-gkey-macro-support/blob/master/lib/data_mappers/char_uinput_mapper.py)).
@@ -101,4 +101,4 @@ So if you have written your config and the daemon doesn't run then you most like
 `2018-11-21 19:21:40,576 [WARNING] {lib.data_mappers.config_reader} - Error(s) in config: {'g3': {'hotkey_type': 'typout does not exist!'}, 'g6': {'hotkey_type': 'typout does not exist!'}}`, which says that `typout` does not exist for `hotkey_type`. To correct it I had to change `'hotkey_type': 'typout'` to `'hotkey_type': 'typeout`.
 
 ### Possible enhancements
-In the future I will probably implement [g810-led](https://github.com/MatMoul/g810-led) so that gkey change to other then default color when they are assigned to something else then `nothing`.
+In the future I will probably implement [g810-led](https://github.com/MatMoul/g810-led) so that gkeys change to other then the default color when they are assigned to something else then `nothing`.
