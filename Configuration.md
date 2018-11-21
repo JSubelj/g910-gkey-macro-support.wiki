@@ -58,7 +58,7 @@ There are currently 4 hotkey types: `nothing`, `shortcut`, `typeout` and `run`, 
 - `nothing`:  Do nothing
 - `typeout`: Types out what is written in "do" key, as you would on a keyboard (note: new line is `\n` and tab is `\t`)
 - `shortcut`: Clicks keys that are separated by a comma at the same time (ex. for copying "ctrl+c", or pasting and writing out: "ctrl+v,i, ,d,i,d, ,i,t"). For characters, only simple ones (without altgr or shift pressing) are supported, so characters like @ can't be typed in shortcut, you'll have to use typeout for that.
-- `run`: Runs a command from command line (in daemon mode only CLI programs more about this here: [Why can't I run graphic programs by default]())
+- `run`: Runs a command from command line (in daemon mode only CLI programs more about this here: [Why can't I run graphic programs by default](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Why-can't-I-run-graphic-programs-by-default))
 
 Also not all possible characters and control keys are supported (yeah no emojis!). Supported characters and control keys can be viewed in [supported_keys.txt](https://github.com/JSubelj/g910-gkey-macro-support/blob/master/docs/supported_keys.txt) (or if you like to dwell in python dicts: [char_uinput_mapper.py](https://github.com/JSubelj/g910-gkey-macro-support/blob/master/lib/data_mappers/char_uinput_mapper.py)).
 

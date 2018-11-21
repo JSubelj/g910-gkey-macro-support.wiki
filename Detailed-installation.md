@@ -13,7 +13,7 @@ So, the most basic install isn't for you! Here you go:
       - with installer: `chmod +x installer.sh; sudo ./installer.sh`
       - by hand:
          - install with setuptools: `sudo python setup.py install --record files.txt`
-         - now you can actually run `sudo g910-gkeys` and it should work but I do not recommend it, more on this here: [Why can't I run graphic programs by default]()
+         - now you can actually run `sudo g910-gkeys` and it should work but I do not recommend it, more on this here: [Why can't I run graphic programs by default](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Why-can't-I-run-graphic-programs-by-default)
          - the installer will also run the following commands: `cp g910-gkeys.service /etc/systemd/system; systemctl daemon-reload`
    - now that the driver is installed you can run it with: `systemctl start g910-gkeys` or (i'm discouraging it: `sudo g910-gkeys`
    - you can also enable it (so that it will run on startup) with: `systemctl enable g910-gkeys`

@@ -8,7 +8,7 @@ user friendly to add functionality to GKeys.
 The code is tested on Logitech G910 keyboard, OS: Manjaro, 4.19.1 Linux kernel, DE: kde plasma 5.14.3.
 
 ## Features
-With this daemon you can effectively use your GKeys. You can bind shortcuts to it (ex. ctrl+c), you can typeout stuff and you can also run applications (to some extent; more on that here: [Why can't I run graphic programs by default](). And for all of that you don't even have to run a XServer, this can be all done from native cli.
+With this daemon you can effectively use your GKeys. You can bind shortcuts to it (ex. ctrl+c), you can typeout stuff and you can also run applications (to some extent; more on that here: [Why can't I run graphic programs by default](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Why-can't-I-run-graphic-programs-by-default). And for all of that you don't even have to run a XServer, this can be all done from native cli.
 
 ## Installation
 The most basic installation (assuming you already have [g810-led controller](https://github.com/MatMoul/g810-led)) is as follows:
@@ -17,5 +17,6 @@ The most basic installation (assuming you already have [g810-led controller](htt
 - disable Gkeys to Fkeys mapping: `g910-led -gkm 1`
 - start the daemon: `systemctl start g910-gkeys`
 - and you are good to go! Press G1 button (with cursor on a writable area) and it should write out `Its WORKING!!!%%`
+- if it does, then you are all set to configure the gkeys to your liking: [Configuration](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Configuration)
 - if it doesn't, don't despair and look into more detailed instructions [here](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Detailed-installation)
 
