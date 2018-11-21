@@ -1,4 +1,4 @@
-So, you want to launch graphical programs by pressing GKeys. Well you can. Just set a shortcut to run a program in your shortcut manager, assign that shortcut to a GKey and your good to go!
+So, you want to launch graphical programs by pressing GKeys. Well you can. Just set a shortcut to run a program in your shortcut manager, assign that shortcut to a GKey and you'r good to go!
 
 ## But I don't want to invent a new shortcut, why can't the driver do that for me
 Well first of all. This driver is, as it is said a driver. It is not meant to run as a normal program that can start graphical processes and what not. There are multiple restrains for that:
