@@ -6,6 +6,7 @@ So, the most basic install isn't for you! Here you go:
    - uinput kernel module (more on this [here](http://tjjr.fi/sw/python-uinput/#Usage))
  - If that's checked then onto the installation:
    - disable Gkeys to Fkeys mapping: `g910-led -gkm 1` (probably will include that on program start)
+     - if you get: `Matching or compatible device not found !` and return code 2, after running this command, unplug and plug back the keyboard and run the command again (you should get no output and return code 0, that indicates it was executed successfully, or you can go to your browser and press G1. After running this command successfully it shouldn't open help.) 
    - load uinput kernel module: `modprobe uinput` (on Manjaro should be loaded by default afaik) 
    - clone repo: `git clone https://github.com/JSubelj/g910-gkey-macro-support.git`
    - move to cloned repo: `cd g910-gkey-macro-support`
