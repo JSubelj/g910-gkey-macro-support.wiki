@@ -15,3 +15,4 @@ If still nothing then try restarting your computer or plugging the keyboard in a
 
  If still no luck, try reinstalling the software and then if still nothing please post an [issue](https://github.com/JSubelj/g910-gkey-macro-support/issues), describe the problem in detail add the configuration, logs and systemctl log via pastebin (or whatever you prefer) and I will try to help.
  
+
