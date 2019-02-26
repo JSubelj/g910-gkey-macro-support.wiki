@@ -1,4 +1,4 @@
-Because I'm from [Slovenia](https://en.wikipedia.org/wiki/Slovenia) the default keymapping is set to slovene (if you pressure me enough I'll change it, ok). So probably the write out of the default configuration for G1 key was not `Its WORKING!!!%%`. So to the config with you! 
+Because I'm from [Slovenia](https://en.wikipedia.org/wiki/Slovenia) the default keymapping is set to slovene (if you pressure me enough I'll change it). So probably the write out of the default configuration for G1 key was not `Its WORKING!!!%%`. So to the config with you! 
 
 ## Location
 Config is located in: `/etc/g910-gkeys/config.json` and is written in json format.
@@ -57,10 +57,10 @@ In each `g*` object you have two entities `hotkey_type` and `do` which set what 
 There are currently 4 hotkey types: `nothing`, `shortcut`, `typeout` and `run`, their functionality is as follows:
 - `nothing`:  Do nothing
 - `typeout`: Types out what is written in "do" key, as you would on a keyboard (note: new line is `\n` and tab is `\t`)
-- `shortcut`: Clicks keys that are separated by a comma at the same time (ex. for copying "ctrl+c", or pasting and writing out: "ctrl+v,i, ,d,i,d, ,i,t"). For characters, only simple ones (without altgr or shift pressing) are supported, so characters like @ can't be typed in shortcut, you'll have to use typeout for that.
+- `shortcut`: Clicks keys that are separated by a comma at the same time (ex. for copying "ctrl+c", or pasting and writing out: "ctrl+v,i, ,d,i,d, ,i,t"). For characters, only simple ones (without altgr or shift pressing) are supported, so characters like @ can't be typed in shortcut, you'll have to use typeout for that. (Or use `altgr+v` on slovenian layout). If there are no commas (`,`) in the `do` field the driver now releases the pressed keys when you release the GKey bind to it, so you can use them as a modifier.
 - `run`: Runs a command from command line (in daemon mode only CLI programs more about this here: [Why can't I run graphic programs by default](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Why-can't-I-run-graphic-programs-by-default))
 
-Also not all possible characters and control keys are supported (yeah no emojis!). Supported characters and control keys can be viewed in [supported_keys.txt](https://github.com/JSubelj/g910-gkey-macro-support/blob/master/docs/supported_keys.txt) (or if you like to dwell in python dicts: [char_uinput_mapper.py](https://github.com/JSubelj/g910-gkey-macro-support/blob/master/lib/data_mappers/char_uinput_mapper.py)).
+Also not all possible characters and control keys are supported (yeah no emojis!). Supported characters and control keys can be viewed in [supported_keys.txt](https://github.com/JSubelj/g910-gkey-macro-support/blob/master/docs/supported_keys.txt) (or if you like to dwell in python dicts (and more consistent): [char_uinput_mapper.py](https://github.com/JSubelj/g910-gkey-macro-support/blob/master/lib/data_mappers/char_uinput_mapper.py)).
 
 
 It is also worth pointing out that Enter and Tab keys are pressed while typing out `\n` and `\t`, so you can use this when controlling a program like vim or terminal without using `shortcut`.

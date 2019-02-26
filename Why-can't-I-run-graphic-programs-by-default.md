@@ -18,7 +18,7 @@ Ok. I give up. You actually can. But I don't recommend it. You can do that by di
 This are some of the plus sides to running the driver with a service manager and I believe there are many more:
 - You don't have to worry about the number of instances spawned. There is only one and you can't by mistake spawn more of them
 - Service manager takes care of correctly shutting down the program
-- The driver launches as soon as possible (if enabled with `systemctl enable g910-gkeys`), giving you functionality before even graphical env can start
+- The driver launches as soon as possible (if enabled with `systemctl enable g910-gkeys`), giving you functionality before even the graphical environment starts
 - You can diagnose the driver by running `systemctl status g910-gkeys` and looking at systemd logs with `journalctl -u g910-gkeys`
 
-So I hope I changed you'r mind and you will use the driver as intended. (But if you don't and stumble on a problem that you can't fix yourself feel free to open an [issue](https://github.com/JSubelj/g910-gkey-macro-support/issues) and I'll try to help as much as I can)
+So I hope I changed your mind and you will use the driver as intended. (But if you don't and stumble on a problem that you can't fix yourself feel free to open an [issue](https://github.com/JSubelj/g910-gkey-macro-support/issues) and I'll try to help as much as I can).
