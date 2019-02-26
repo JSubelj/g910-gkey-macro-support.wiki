@@ -11,6 +11,8 @@ The code is tested on Logitech G910 keyboard, OS: Manjaro, 4.19.1 Linux kernel, 
 With this daemon you can effectively use your GKeys. You can bind shortcuts to it (ex. ctrl+c), you can typeout stuff and you can also run applications (to some extent; more on that here: [Why can't I run graphic programs by default](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Why-can't-I-run-graphic-programs-by-default). And for all of that you don't even have to run a XServer, this can be all done from native cli.
 
 ## Installation
+It's live on [AUR](https://aur.archlinux.org/packages/g910-gkeys-git/)
+
 Note: From version 0.2.0 forward you don't need g810-led controller because disabling the mapping is done inside the driver.
 
 The most basic installation (for non ArchLinux based distros) ~~(assuming you already have [g810-led controller](https://github.com/MatMoul/g810-led))~~ is as follows:
@@ -22,8 +24,3 @@ The most basic installation (for non ArchLinux based distros) ~~(assuming you al
 - if it does, then you are all set to configure the gkeys to your liking: [Configuration](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Configuration)
 - if it doesn't, don't despair and look into more detailed instructions [here](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Detailed-installation)
 
-### For Arch based distros:
-- Copy the pkgbuild folder to your system and build the tarball: `makepkg`
-- Install the tarball with pacman: `pacman -U g910-gkeys-git-*.*.*-1-any.pkg.tar.xz` (fill in the correct version number)
-
-I will probably upload the PKGBUILD to AUR soon so you can install the driver with your favorite AUR helper.
