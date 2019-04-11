@@ -1,5 +1,17 @@
 So you stumbled on an issue and you don't know where to look at what went wrong. No problem, I'm here to help.
 
+## Installation Troubleshooting
+
+First you need to make sure that the version of Python is 3.7 (3.6 should also work) with `python3 --version`.
+If you have the 3.7 installed but the above command returns some other version, try command `python3.7 --version`. Then run `sudo python3.7 setup.py install`.
+
+On some distros there was also problems with not having python devel, pip and gcc installed so try check that you have those packages installed.
+
+There has also been a few reported issues with installing the software on various platforms. Check out the [Issues](https://github.com/JSubelj/g910-gkey-macro-support/issues?q=is%3Aissue+is%3Aclosed+label%3A%22good+first+issue%22) with tag `good first issue`.
+
+
+## Execution Troubleshooting
+
 The main information you can get is systemd logs and driver's log. Systemd status and logs can be found by running:
 
 - status: `systemctl status g910-gkeys`
