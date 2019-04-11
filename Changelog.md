@@ -1,12 +1,17 @@
 # Current:
+**RELEASE-0.2.3:**
+  - Updated readme and wiki
+  - When running now prints PID
+  - Bugfix:
+    - Fixed a bug causing the driver not shutting down
+    
+# Older:
 
 **RELEASE-0.2.2:**
   - Versioning fix
   - Added -v and --version flags to display version
   - Flags -v, --version and --help can now be executed as normal user
   - Project is now consistently named g910-gkeys (GitHub repo name stays the same)
-
-# Older:
 
 **RELEASE-0.2.1:**
   - Hotfix: The driver could not find the keyboard on boot.
