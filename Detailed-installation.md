@@ -2,7 +2,7 @@ For Arch based distros: It's live on [AUR](https://aur.archlinux.org/packages/g9
 
 So, the most basic install isn't for you! Here you go:
  - First check that you have the needed requirements:
-   - Python 3.7
+   - Python 3.7 (3.6 should work)
    - git
    - ~~[g810-led controller](https://github.com/MatMoul/g810-led) (we've got a package for Arch based distros: [aur](https://aur.archlinux.org/packages/g810-led-git/))~~
    - uinput kernel module (more on this [here](http://tjjr.fi/sw/python-uinput/#Usage))
@@ -15,7 +15,7 @@ So, the most basic install isn't for you! Here you go:
    - install it (you can do this the easy way with installer or your way):
       - with installer: `chmod +x installer.sh; sudo ./installer.sh`
       - by hand:
-         - install with setuptools: `sudo python setup.py install --record files.txt`
+         - install with setuptools: `sudo python3 setup.py install --record files.txt`
          - now you can actually run `sudo g910-gkeys` and it should work but I do not recommend it, more on this here: [Why can't I run graphic programs by default](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Why-can't-I-run-graphic-programs-by-default)
          - the installer will also run the following commands: `cp g910-gkeys.service /usr/lib/systemd/system; systemctl daemon-reload`
    - now that the driver is installed you can run it with: `systemctl start g910-gkeys` or (i'm discouraging it: `sudo g910-gkeys`
