@@ -1,11 +1,18 @@
 # Current:
+**RELEASE-0.2.4:**
+  - Changed logger levet to INFO
+  - g910-gkeys.service is now platform independant (no more /usr/local/bin vs /usr/bin)
+  - Updated Troubleshooting wiki
+  - Bugfix:
+    - Changed 'is' keyword with '==' with string literals
+    
+# Older:
+
 **RELEASE-0.2.3:**
   - Updated readme and wiki
   - When running now prints PID
   - Bugfix:
     - Fixed a bug causing the driver not shutting down
-    
-# Older:
 
 **RELEASE-0.2.2:**
   - Versioning fix
