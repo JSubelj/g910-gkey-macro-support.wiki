@@ -1,12 +1,23 @@
 # Current:
+**RELEASE-0.2.5:**
+  - Four profiles (Mkeys to switch profiles, up to 28 GKey bindings)
+  - New hotkey_type python (execute simple one-line python code on a Gkey press)
+  - New argument -c PATH or --set-config PATH to load a different config on startup
+  - Remove uinput device on exit consequently (reworked exit strategy)
+  - Detecting JSONDecodeError helps on syntax problems in config.json with better error messages
+  - Added uninstall script and improved install script
+  - Keyboard layouts:
+    - Fixed 'w' char in fr
+    - Added '?' character in en
+
+# Older:
+
 **RELEASE-0.2.4:**
   - Changed logger levet to INFO
   - g910-gkeys.service is now platform independant (no more /usr/local/bin vs /usr/bin)
   - Updated Troubleshooting wiki
   - Bugfix:
     - Changed 'is' keyword with '==' with string literals
-    
-# Older:
 
 **RELEASE-0.2.3:**
   - Updated readme and wiki
