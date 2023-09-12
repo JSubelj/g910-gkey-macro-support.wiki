@@ -6,3 +6,6 @@ This roadmaps contains set goals for the driver.
 
 # 0.3.0
  - Refactor to object-oriented style to better handle circular imports
+
+# 0.4.0
+ - Run daemon with user privileges

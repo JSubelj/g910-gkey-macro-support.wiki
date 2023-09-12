@@ -28,11 +28,15 @@ If you would like to donate to this project please contact me on my email. If th
 I would like to thank everyone that contributed their code for the driver:
  - Jez Mckinley (https://github.com/tabashir/g910-gkey-macro-support)
 
+# List of maintainers
+ - Marcel Grolms [suabo](https://github.com/suabo)
+
 # Thanks
 To everyone that opened an Issue, pointing out a bug or an enhancement I am really grateful. I would especially like to thank:
  - [MatMoul](https://github.com/MatMoul) for his [g810-led](https://github.com/MatMoul/g810-led) controller
  - [xShirase](https://github.com/xShirase) for the [code](https://github.com/CReimer/g910-gkey-uinput/issues/3) on which I built this driver
  - [frostworx](https://github.com/frostworx) for contributing his [PKGBUILD script](https://github.com/JSubelj/g910-gkey-macro-support/issues/1)
+ - [zocker-160](https://github.com/zocker-160) for his [keyboard-center](https://github.com/zocker-160/keyboard-center) where I got the bytecodes to support more keyboards from
  
  # Contact information
  If you would like to send me mail please go for it. I would just like to ask you to add the name of this driver into the subject field.

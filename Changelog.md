@@ -1,4 +1,7 @@
 # Current:
+**v0.4.0:**
+  - driver is installed and executable with user privileges
+
 **v0.3.0:**
   - now supporting the following keyboards:
     - LogitechG915

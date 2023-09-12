@@ -1,8 +1,8 @@
 ## Uninstall the old version
-It is recommended to first uninstall the driver (as seen in [Uninstalling](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Uninstalling) section), of course not removing the `/etc/g910-gkeys/config.json`.
+It is recommended to first uninstall the driver (as seen in [Uninstalling](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Uninstalling) section), of course not removing the `/etc/g910-gkeys/config.json` and `$HOME/.config/g910-gkeys/config.json`.
 
 ## For not an ArchLinux based distro
-After the uninstall run `sudo python setup.py install` and the program should install itself.
+After the uninstallation run `pip install -e ./` from within the driver folder and the program should install itself.
  
 
 ## For ArchLinux based distro
@@ -11,5 +11,15 @@ Even though the upper command will work on Arch based distros it is better to in
 Even better, use the [AUR](https://aur.archlinux.org/packages/g910-gkeys-git/)
 
 ### Use profile feature after upgrade to 0.2.4
- If you update from version <= v0.2.4 you will need to make some manual changes to your `/etc/g910-gkeys/config.json` to make use of the new gkey profile feature.
+ If you update from version <= v0.2.4 you will need to make some manual changes to your `$HOME/.config/g910-gkeys/config.json` to make use of the new gkey profile feature.
  You don't need to do anything if you don't want to use the profile feature your old config will be loaded as default profile m1.
+ 
+### <= v0.3.0
+If you use the installer your old config will be moved to the new location automatically. On manual installations you need to move your old config file to the new location and set the permissions to your username.
+```
+sudo mv /etc/g910-gkeys/config.json "$HOME"/.config/g910-gkeys/config.json
+sudo chown "$USER":"$USER" "$HOME"/.config/g910-gkeys/config.json
+```
+
+You can delete the old log file `sudo rm /var/log/g910-gkeys.log`.  
+Default location of the log file is now `$HOME/g910-gkeys.log` but can be changed in the config.
