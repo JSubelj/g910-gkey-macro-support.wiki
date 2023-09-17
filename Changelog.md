@@ -1,6 +1,10 @@
 # Current:
 **v0.4.0:**
   - driver is installed and executable with user privileges
+  - #46 Build requirements
+  - #55 support of more keyboards
+  - #66 Change Log Level without need to rebuild
+  - #63 Only one config for multiple user system-wide
 
 **v0.3.0:**
   - now supporting the following keyboards:

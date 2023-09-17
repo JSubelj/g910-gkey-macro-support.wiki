@@ -1,5 +1,5 @@
 ## Uninstall the old version
-It is recommended to first uninstall the driver (as seen in [Uninstalling](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Uninstalling) section), of course not removing the `/etc/g910-gkeys/config.json` and `$HOME/.config/g910-gkeys/config.json`.
+It is recommended to first uninstall the driver (as seen in [Uninstalling](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Uninstalling) section), of course not removing the `/etc/g910-gkeys/config.json` or `$HOME/.config/g910-gkeys/config.json`.
 
 ## For not an ArchLinux based distro
 After the uninstallation run `pip install -e ./` from within the driver folder and the program should install itself.
@@ -22,4 +22,4 @@ sudo chown "$USER":"$USER" "$HOME"/.config/g910-gkeys/config.json
 ```
 
 You can delete the old log file `sudo rm /var/log/g910-gkeys.log`.  
-Default location of the log file is now `$HOME/g910-gkeys.log` but can be changed in the config.
+If you want to keep the log in this folder you can change the permissions on the log file `sudo chown $USER:$USER /var/log/g910-gkeys.log` and change the log_path in your config. Default location of the log file is now `$HOME/g910-gkeys.log` but can be changed in the config.
