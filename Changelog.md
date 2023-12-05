@@ -1,4 +1,11 @@
 # Current:
+
+**v0.4.1:**
+  - #85 install unit file to systemd user unit dir 
+  - log output of installation to install.log
+  - renamed installer.sh to install and uninstall.sh to uninstall
+  - added installer for pre build package 
+
 **v0.4.0:**
   - driver is installed and executable with user privileges
   - #46 Build requirements

@@ -20,6 +20,36 @@ Open the directory: `cd g910-gkey-macro-support` or `cd g910-gkey-macro-support-
 ### Installer (recommended)
 To run the installer you need to make it executable `chmod +x installer.sh` and then execute it `./installer.sh`. You can do this with in one line `chmod +x installer.sh; ./installer.sh`
 
+### Install pre-build package via pip
+1. Install the package `pip install g910-gkeys`
+
+2. Setup uinput to be loaded in kernel: 
+    ```bash
+    wget https://raw.githubusercontent.com/JSubelj/g910-gkey-macro-support/master/etc/uinput-g910-gkeys.conf; sudo mv uinput-g910-gkeys.conf /etc/modules-load.d/uinput-g910-gkeys.conf
+    ```
+   
+3. Setup udev for user permission on uinput and usb:
+    ```bash
+    wget https://raw.githubusercontent.com/JSubelj/g910-gkey-macro-support/master/etc/60-g910-gkeys.rules; sudo mv 60-g910-gkeys.rules /etc/udev/rules.d/60-g910-gkeys.rules
+    ```
+   
+4. Setup service:
+    ```bash
+    wget https://raw.githubusercontent.com/JSubelj/g910-gkey-macro-support/master/etc/g910-gkeys.service; sudo mv g910-gkeys.service /usr/lib/systemd/user/g910-gkeys.service
+    ```
+
+5. Reload udev & service daemon: 
+    ```bash
+    sudo systemctl restart udev; systemctl --user daemon-reload
+    ```
+
+6. Download sample config:
+    ```bash
+    mkdir -p "$HOME"/.config/g910-gkeys; wget https://raw.githubusercontent.com/JSubelj/g910-gkey-macro-support/master/etc/config.json; mv config.json "$HOME"/.config/g910-gkeys/config.json
+    ```
+
+7. Enable and start service `systemctl --user enable --now g910-gkeys.service`
+
 ### Build package from source
 1. Build and install the package with setuptools: `pip install -e ./`
 2. Verify a successful build and install by running `g910-gkeys -v`  
