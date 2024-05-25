@@ -1,5 +1,8 @@
 # Current:
 
+**v0.4.2:**
+  - #87 fixed prev, next and stop media keys not working
+
 **v0.4.1:**
   - #85 install unit file to systemd user unit dir 
   - log output of installation to install.log
