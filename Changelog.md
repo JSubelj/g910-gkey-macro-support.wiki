@@ -1,5 +1,12 @@
 # Current:
 
+**v0.5.0:**
+  - implemented hidapi instead of libusb
+
+**v0.4.3:**
+  - fixed file permission problem with uninstall script
+  - 
+
 **v0.4.2:**
   - #87 fixed prev, next and stop media keys not working
 
