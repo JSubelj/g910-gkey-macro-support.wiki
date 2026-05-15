@@ -1,6 +1,6 @@
 ## Requirements
 First check that you have the needed requirements:
- - Python >=3.7
+ - Python >=3.12
  - uinput kernel module (more on this [here](http://tjjr.fi/sw/python-uinput/#Usage))
 
 For Arch based distros: It's live on [AUR](https://aur.archlinux.org/packages/g910-gkeys-git/)
@@ -54,7 +54,7 @@ To run the installer you need to make it executable `chmod +x installer.sh` and 
 1. Build and install the package with setuptools: `pip install -e ./`
 2. Verify a successful build and install by running `g910-gkeys -v`  
   You should see something like this:  
-  `g910-gkeys 0.4.0 by Jan Šubelj`
+  `g910-gkeys 0.5.0 by Jan Šubelj`
 3. Install the driver as a system service: `cp ./etc/g910-gkeys.service "$HOME"/.config/systemd/user/g910-gkeys.service; systemctl --user daemon-reload`
 4. To start the driver now and automatically on every boot run `systemctl --user enable --now g910-gkeys`
  

@@ -1,5 +1,8 @@
 # Current:
 
+**v0.5.1:**
+  - use hidraw instead of libusb to share the interface with other applications like OpenRGB
+
 **v0.5.0:**
   - implemented hidapi instead of libusb
 

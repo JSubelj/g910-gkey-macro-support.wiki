@@ -27,4 +27,4 @@ Information about how to remove driver from you system are [here](https://github
 If you like to contribute to this project please start [here](https://github.com/JSubelj/g910-gkey-macro-support/wiki/Contributing)
 
 The code is tested on Logitech G910 keyboard with
-- OS: Ubuntu 20.04.6 LTS, Linux 5.4.0-159-generic, GNOME: 3.36.9
+- OS: Ubuntu 24.04.4 LTS, Linux 6.8.0-111-generic, GNOME: 46.0
